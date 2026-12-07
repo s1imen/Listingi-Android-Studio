@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">19.Movies</string>
+    <string name="title">Каталог фильмов</string>
+    <string name="hint_search">Поиск по названию или жанру</string>
+    <string name="btn_back">Назад</string>
+</resources>
+
