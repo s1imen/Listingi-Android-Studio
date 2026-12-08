@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">22.Quiz</string>
+    <string name="btn_next">Дальше</string>
+    <string name="btn_restart">Сначала</string>
+</resources>
